@@ -19,4 +19,4 @@ Hi, I'm Harsha. I'm a software engineer at [Arctic Wolf](https://arcticwolf.com/
 
 ### Outside work
 
-Football (Manchester United) and cricket, mostly. Science fiction; see what I'm [reading](/reading/). The occasional motorcycle ride, and running and lifting to stay fit.
+I follow football and cricket, and I'm a big Manchester United fan. I enjoy reading science fiction (you can see what I'm reading [here](/reading/)). I also like going on motorcycle rides, and I run and lift weights to stay fit.
