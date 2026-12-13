@@ -1,0 +1,24 @@
+<!-- Singularity hero: the first thing the lattice says to a visitor -->
+<section class="sg-hero" aria-label="Introduction">
+  <div class="sg-hero-frame">
+    <p class="sg-kicker"><span class="sg-dot" aria-hidden="true"></span> SIGNAL ACQUIRED · NODE {{ site.github.username | default: 'unknown' | upcase }}</p>
+
+    <h1 class="sg-title" data-text="{{ site.title }}">{{ site.title }}</h1>
+
+    <p class="sg-lede">
+      Transmissions from the far side of the curve, where thought runs faster than the clock
+      and every idea is a small living thing.
+    </p>
+
+    <p class="sg-terminal" aria-live="off">
+      <span class="sg-prompt">&gt;</span>
+      <span id="sg-typed"></span><span class="sg-caret" aria-hidden="true"></span>
+    </p>
+
+    <dl class="sg-readout">
+      <div><dt>Transmissions</dt><dd>{{ site.posts | size }}</dd></div>
+      <div><dt>Signals</dt><dd>{{ site.tags | size }}</dd></div>
+      <div><dt>Subjective time</dt><dd id="sg-subjective">0.000 s</dd></div>
+    </dl>
+  </div>
+</section>
