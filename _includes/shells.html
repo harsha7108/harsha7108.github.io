@@ -1,9 +1,15 @@
-{%- comment -%} Nested shells around a red core. Decorative only. {%- endcomment -%}
+{%- comment -%} Nested shells around a red core, drawn like an instrument. Decorative only. {%- endcomment -%}
 <svg class="shells" viewBox="0 0 600 600" aria-hidden="true" focusable="false">
+  <g class="ticks">
+    {%- for i in (0..71) -%}
+      {%- assign major = i | modulo: 6 -%}
+      <line x1="300" y1="4" x2="300" y2="{% if major == 0 %}18{% else %}10{% endif %}" transform="rotate({{ i | times: 5 }} 300 300)" />
+    {%- endfor -%}
+  </g>
   <circle class="shell" cx="300" cy="300" r="296" />
-  <circle class="shell shell-dash" cx="300" cy="300" r="248" />
-  <circle class="shell" cx="300" cy="300" r="196" />
-  <circle class="shell shell-red" cx="300" cy="300" r="142" />
-  <circle class="shell shell-dash slow" cx="300" cy="300" r="96" />
+  <g class="spin spin-slow"><circle class="shell-dots" cx="300" cy="300" r="248" /></g>
+  <g class="spin spin-orbit"><circle class="shell" cx="300" cy="300" r="196" /><circle class="body" cx="300" cy="104" r="4" /></g>
+  <g class="spin spin-orbit-red"><circle class="shell shell-red" cx="300" cy="300" r="142" /><circle class="body body-red" cx="442" cy="300" r="3" /></g>
+  <g class="spin spin-fast"><circle class="shell-dots" cx="300" cy="300" r="96" /></g>
   <circle class="core" cx="300" cy="300" r="46" />
 </svg>
