@@ -12,10 +12,10 @@ author:
 
 # Links shown in the footer. Leave a value empty to hide it.
 links:
-  github: https://github.com/harsha7108
-  email:
+  github:
+  email: rharshareddy2001@gmail.com
   x:
-  linkedin:
+  linkedin: https://www.linkedin.com/in/harsha-reddy-0852401bb/
 
 # Build
 permalink: /posts/:title/

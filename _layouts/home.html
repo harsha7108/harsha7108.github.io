@@ -1,27 +1,8 @@
 ---
 layout: default
 ---
-<section class="intro">
-  {%- include shells.html -%}
-  <h1 class="intro-name">{{ site.title }}</h1>
-  <p class="intro-line">{{ site.description }}</p>
-</section>
-
-<section class="index" aria-labelledby="index-label">
-  <h2 id="index-label" class="label">Writing</h2>
-  {%- if site.posts.size > 0 %}
-  <ol class="entries">
-    {%- for post in site.posts %}
-    <li>
-      <a class="entry" href="{{ post.url | relative_url }}">
-        <span class="entry-no">{% include post-number.html post=post %}</span>
-        <span class="entry-title">{{ post.title }}</span>
-        <time class="entry-date" datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: '%d %b %Y' }}</time>
-      </a>
-    </li>
-    {%- endfor %}
-  </ol>
-  {%- else %}
-  <p class="empty">Nothing published yet.</p>
-  {%- endif %}
-</section>
+{%- include shells.html -%}
+<h1 class="page-title">Hi, I'm Harsha.</h1>
+<div class="prose">
+  {{ content }}
+</div>

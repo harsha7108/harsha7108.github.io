@@ -1,11 +1,11 @@
 <header class="masthead">
-  <a class="mark" href="{{ '/' | relative_url }}" aria-label="Home">
-    <span class="mark-dot" aria-hidden="true"></span>{{ site.title }}
-  </a>
   <nav class="nav" aria-label="Primary">
     {%- assign here = page.url -%}
-    <a href="{{ '/' | relative_url }}"{% if here == '/' %} aria-current="page"{% endif %}>writing</a>
-    <a href="{{ '/archive/' | relative_url }}"{% if here == '/archive/' %} aria-current="page"{% endif %}>archive</a>
-    <a href="{{ '/about/' | relative_url }}"{% if here == '/about/' %} aria-current="page"{% endif %}>about</a>
+    {%- assign items = "/:home,/writing/:writing,/reading/:reading,/about/:about" | split: "," -%}
+    {%- for item in items -%}
+      {%- assign parts = item | split: ":" -%}
+      {%- unless forloop.first %}<span class="sep" aria-hidden="true">/</span>{% endunless -%}
+      <a href="{{ parts[0] | relative_url }}"{% if here == parts[0] %} aria-current="page"{% endif %}>{{ parts[1] }}</a>
+    {%- endfor -%}
   </nav>
 </header>

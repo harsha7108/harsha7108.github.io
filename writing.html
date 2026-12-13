@@ -1,0 +1,18 @@
+---
+layout: default
+title: Writing
+permalink: /writing/
+---
+<h1 class="page-title">Writing</h1>
+{%- if site.posts.size > 0 %}
+<ol class="entries">
+  {%- for post in site.posts %}
+  <li>
+    <time datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: '%d %b %Y' }}</time>
+    <a href="{{ post.url | relative_url }}">{{ post.title }}</a>
+  </li>
+  {%- endfor %}
+</ol>
+{%- else %}
+<p class="empty">Nothing published yet.</p>
+{%- endif %}

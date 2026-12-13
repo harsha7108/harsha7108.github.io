@@ -1,0 +1,27 @@
+---
+layout: default
+title: Reading
+permalink: /reading/
+---
+<h1 class="page-title">Reading</h1>
+<div class="prose">
+  {%- for y in site.data.books %}
+  <h3>{{ y.year }}</h3>
+  {%- if y.reading %}
+  <p class="sub">Currently reading</p>
+  <ul>
+    {%- for book in y.reading %}
+    <li><a href="{{ book.url }}"><em>{{ book.title }}</em></a> by {{ book.author }}</li>
+    {%- endfor %}
+  </ul>
+  {%- endif %}
+  {%- if y.read %}
+  {%- if y.reading %}<p class="sub">Read</p>{% endif %}
+  <ul>
+    {%- for book in y.read %}
+    <li><a href="{{ book.url }}"><em>{{ book.title }}</em></a> by {{ book.author }}</li>
+    {%- endfor %}
+  </ul>
+  {%- endif %}
+  {%- endfor %}
+</div>

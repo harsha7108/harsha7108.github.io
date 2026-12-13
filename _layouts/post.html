@@ -3,29 +3,13 @@ layout: default
 ---
 {%- assign words = content | strip_html | number_of_words -%}
 {%- assign minutes = words | divided_by: 200 | at_least: 1 -%}
-<article class="post">
-  <header class="post-head">
-    <p class="meta">
-      <span class="meta-no">№ {% include post-number.html post=page %}</span>
-      <time datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | date: '%d %b %Y' }}</time>
-      <span>{{ minutes }} min</span>
-    </p>
-    <h1 class="post-title">{{ page.title }}</h1>
-    {%- if page.description %}<p class="post-dek">{{ page.description }}</p>{% endif %}
-  </header>
-
+<article>
+  <h1 class="page-title">{{ page.title }}</h1>
+  <p class="meta">
+    <time datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | date: '%d %b %Y' }}</time>
+    <span>{{ minutes }} min read</span>
+  </p>
   <div class="prose">
     {{ content }}
   </div>
-
-  {%- if page.previous or page.next %}
-  <nav class="pager" aria-label="More writing">
-    {%- if page.previous %}
-    <a class="pager-prev" href="{{ page.previous.url | relative_url }}"><span class="label">Earlier</span>{{ page.previous.title }}</a>
-    {%- endif %}
-    {%- if page.next %}
-    <a class="pager-next" href="{{ page.next.url | relative_url }}"><span class="label">Later</span>{{ page.next.title }}</a>
-    {%- endif %}
-  </nav>
-  {%- endif %}
 </article>

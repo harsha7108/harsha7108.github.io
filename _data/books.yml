@@ -1,0 +1,42 @@
+# Reading log. Newest year first.
+# Each book: title (full title), author, url.
+
+- year: 2026
+  reading:
+    - title: "The Black Swan: The Impact of the Highly Improbable"
+      author: Nassim Nicholas Taleb
+      url: https://en.wikipedia.org/wiki/The_Black_Swan:_The_Impact_of_the_Highly_Improbable
+    - title: Accelerando
+      author: Charles Stross
+      url: https://en.wikipedia.org/wiki/Accelerando
+  read:
+    - title: "The Dispossessed: An Ambiguous Utopia"
+      author: Ursula K. Le Guin
+      url: https://en.wikipedia.org/wiki/The_Dispossessed
+    - title: A Scanner Darkly
+      author: Philip K. Dick
+      url: https://en.wikipedia.org/wiki/A_Scanner_Darkly
+    - title: Ubik
+      author: Philip K. Dick
+      url: https://en.wikipedia.org/wiki/Ubik
+    - title: There Is No Antimemetics Division
+      author: qntm
+      url: https://en.wikipedia.org/wiki/There_Is_No_Antimemetics_Division
+
+- year: 2025
+  read:
+    - title: "Masters of Doom: How Two Guys Created an Empire and Transformed Pop Culture"
+      author: David Kushner
+      url: https://en.wikipedia.org/wiki/Masters_of_Doom
+    - title: Hyperion
+      author: Dan Simmons
+      url: https://en.wikipedia.org/wiki/Hyperion_(Simmons_novel)
+    - title: "Antifragile: Things That Gain from Disorder"
+      author: Nassim Nicholas Taleb
+      url: https://en.wikipedia.org/wiki/Antifragile_(book)
+    - title: "Fooled by Randomness: The Hidden Role of Chance in Life and in the Markets"
+      author: Nassim Nicholas Taleb
+      url: https://en.wikipedia.org/wiki/Fooled_by_Randomness
+    - title: "Debt: The First 5,000 Years"
+      author: David Graeber
+      url: https://en.wikipedia.org/wiki/Debt:_The_First_5000_Years
